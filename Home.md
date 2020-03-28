@@ -8,6 +8,6 @@ Sleep messages and responses are randomly selected from a configurable list with
 
 Wakeup calls currently work by damaging and restoring 1 health.
 
-##[Commands](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Commands)
+## [Commands](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Commands)
 
-##[Permissions](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Permissions)
+## [Permissions](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Permissions)
