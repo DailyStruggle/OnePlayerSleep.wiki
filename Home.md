@@ -10,4 +10,6 @@ Wakeup calls currently work by damaging and restoring 1 health.
 
 ## [Commands](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Commands)
 
+## [Configuration](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Configuration)
+
 ## [Permissions](https://github.com/DailyStruggle/OnePlayerSleep/wiki/Permissions)
