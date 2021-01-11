@@ -12,7 +12,7 @@ Each message contains:
 for example,
 
 asdf:  
-    > global: "[username] is ded"  
+>     global: "[username] is ded"  
 >     hover: "&eWake up!"  
 >     wakeup: "[username] says live!"  
 >     cantWakeup: "no"  
