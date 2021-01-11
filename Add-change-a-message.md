@@ -12,8 +12,8 @@ Each message contains:
 for example,
 
 asdf:  
-&nbsp;    global: "[username] is ded"  
-&nbsp;    hover: "&eWake up!"  
-&nbsp;    wakeup: "[username] says live!"  
-&nbsp;    cantWakeup: "no"  
-&nbsp;    chance: 2.0  
+&nbsp;&nbsp;&nbsp;&nbsp;    global: "[username] is ded"  
+&nbsp;&nbsp;&nbsp;&nbsp;    hover: "&eWake up!"  
+&nbsp;&nbsp;&nbsp;&nbsp;    wakeup: "[username] says live!"  
+&nbsp;&nbsp;&nbsp;&nbsp;    cantWakeup: "no"  
+&nbsp;&nbsp;&nbsp;&nbsp;    chance: 2.0  
