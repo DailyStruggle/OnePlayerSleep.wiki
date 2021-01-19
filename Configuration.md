@@ -36,6 +36,9 @@ also syncs weather between worlds to make sleeping consistent.
 ### doOtherDimensions: 
 option to show sleep messages to players in worlds containing the same name, regardless of dimension
 
+### useSleepingIgnored: 
+option to do or don't consider sleepingIgnored player flag. With essentialsX, an _afk_ player would have sleepingIgnored set to _true_ and therefore OnePlayerSleep would skip them when considering whether to give them a message.
+
 ### version: 
 used to check if config file needs to be updated.
 The old config.yml is automatically backed up before making a new one.
