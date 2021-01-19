@@ -9,3 +9,6 @@
 
 ### sleep reload
 '/sleep reload' reloads settings and messages from configuration files.
+
+### sleep test
+'/sleep test' allows operators to test announcement of messages and their response. Add message name parameter to test a specific message.
