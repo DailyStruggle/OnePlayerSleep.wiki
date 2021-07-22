@@ -5,7 +5,7 @@
 '/sleep help' lists available commands based on your permissions
 
 ### sleep wakeup
-'/sleep wakeup' starts the wakeup task. This command is run with parameters when clicking a sleep message, though it can also be run on its own.
+'/sleep wakeup' - starts the wakeup task. This command is run with parameters when clicking a sleep message, though it can also be run on its own.
 
 Relevant permission nodes:
 * sleep.global
@@ -18,7 +18,7 @@ usage:
 * /sleep wakeup [world] [list].[message] - exact message by name, sent from that world
 
 ### sleep reload
-'/sleep reload' reloads settings and messages from configuration files.
+'/sleep reload' - reloads settings and messages from configuration files.
 
 Relevant permission nodes:
 * sleep.reload
@@ -29,7 +29,7 @@ usage:
   _allow player to wake any world_
 
 ### sleep test
-'/sleep test' allows operators to test announcement of messages and their response. Add parameters to test a specific world or message.
+'/sleep test' - allows operators to test announcement of messages and their response. Add parameters to test a specific world or message.
 The world used for console commands is defined in config.yml
 A console sending this command might see a message for each world in the sendTo list for the source world
 
