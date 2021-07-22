@@ -1,5 +1,5 @@
 ### sleep
-'/sleep' without any arguments will call /sleep help
+'/sleep' - calls /sleep help
 
 ### sleep help
 '/sleep help' - lists available commands based on your permissions
