@@ -2,7 +2,7 @@
 '/sleep' without any arguments will call /sleep help
 
 ### sleep help
-'/sleep help' lists available commands based on your permissions
+'/sleep help' - lists available commands based on your permissions
 
 ### sleep wakeup
 '/sleep wakeup' - starts the wakeup task. This command is run with parameters when clicking a sleep message, though it can also be run on its own.
