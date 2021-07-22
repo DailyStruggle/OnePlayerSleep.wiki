@@ -9,7 +9,7 @@
 
 Relevant permission nodes:
 * sleep.global
-> _allow player to wake any world_
+  _allow player to wake any world_
 
 usage: 
 * /sleep wakeup - wake the world you're in, using the last sleep message sent to the player
@@ -22,11 +22,11 @@ usage:
 
 Relevant permission nodes:
 * sleep.reload
-> _allow player to reload the plugin_
+  _allow player to reload the plugin_
 
 usage:
 * sleep.global
-> _allow player to wake any world_
+  _allow player to wake any world_
 
 ### sleep test
 '/sleep test' allows operators to test announcement of messages and their response. Add parameters to test a specific world or message.
@@ -35,10 +35,12 @@ A console sending this command might see a message for each world in the sendTo 
 
 Relevant permission nodes:
 * sleep.test
-> _allow player to run this command_
+  _allow player to run this command_
 
 usage: 
 * /sleep test - random message from the world you're in, using that world's list
 * /sleep test [world] - random message from that world's list, sent from that world
 * /sleep test [world] [list] - random message from the list defined, sent from that world
 * /sleep test [world] [list].[message] - exact message by name, sent from that world
+
+
